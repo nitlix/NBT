@@ -1,0 +1,12 @@
+{
+    "name": "nbts",
+    "version": "0.0.1",
+    "description": "Bun app template",
+    "main": "./dist/exports.js",
+    "keywords": [],
+    "author": "Nitlix LLC",
+    "license": "MIT",
+    "dependencies": {
+        "@types/bun": "^1.3.10"
+    }
+}

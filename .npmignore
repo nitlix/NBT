@@ -1,0 +1,28 @@
+src/
+package-lock.json
+tsconfig.json
+bun.lockb
+bun.lock
+
+# git
+.gitignore
+.gitattributes
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# lockfiles
+package-lock.json
+deno.lock
+pnpm-lock.yaml
+
+# cloudflare vars
+.dev.vars
